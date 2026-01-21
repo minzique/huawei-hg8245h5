@@ -1,0 +1,32 @@
+# Sensitive configuration files
+config_dump.xml
+*.xml
+
+# Private documentation with credentials
+CREDENTIALS_AND_SETTINGS.md
+ACCESS_GUIDE.md
+SESSION_LOG.md
+
+# Log files with potential sensitive data
+kernel_boot_log.txt
+wan_info.txt
+ipv6_disable_attempt.txt
+*.log
+
+# Private notes
+private/
+.private/
+
+# Agent context (not needed for public)
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
